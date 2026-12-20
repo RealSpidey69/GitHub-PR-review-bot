@@ -1,0 +1,13 @@
+enabled: true
+include:
+  - "src/**"
+  - "test/**"
+exclude:
+  - "**/package-lock.json"
+  - "**/dist/**"
+categories: [bug, test, style]
+max_files: 8
+max_file_bytes: 200000
+max_patch_bytes: 10000
+max_changed_lines: 250
+max_comments: 8
